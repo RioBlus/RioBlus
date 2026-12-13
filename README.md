@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm RioBlus 👋
+# Hi, I'm RioBlu 👋
 
 **Undergraduate @ Nanchang University · Competitive Programmer · C++**
 
